@@ -163,4 +163,5 @@ How every agent, model or person working in the system behaves.
 | [AG-03](agents/AG-03-hand-offs-are-written.md) | Hand-offs are written | fix | process (recorded evidence) |
 | [AG-04](agents/AG-04-ask-when-blocked-act-when-clear.md) | Ask when blocked, act when clear | consider | model judgement |
 | [AG-06](agents/AG-06-every-change-carries-its-author-s-stamp.md) | Every change carries its author's stamp | fix | CI check |
+| [AG-07](agents/AG-07-partner-tools-free-in-domain-strict-across-agents.md) | Partner tools are free in their own domain, strict across agents | fix | model judgement |
 | [AG-05](agents/AG-05-when-in-doubt-consult-this-repository.md) | When in doubt, consult this repository | fix | process (recorded evidence) |

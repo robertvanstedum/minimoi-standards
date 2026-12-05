@@ -15,7 +15,7 @@ Precedence: this repository → the project's own AGENTS.md → the specs of a g
 | Read | For |
 |---|---|
 | [LIFECYCLE.md](LIFECYCLE.md) | The whole path, stage by stage, with the gate at each step and who owns it |
-| [rules/INDEX.md](rules/INDEX.md) | All 79 rules in 12 areas, each with id, severity and how it is enforced |
+| [rules/INDEX.md](rules/INDEX.md) | All 80 rules in 12 areas, each with id, severity and how it is enforced |
 | [templates/](templates/) | Spec, detailed design, review, sign-off, release ticket, incident record, pull request |
 | [skills/code-review/SKILL.md](skills/code-review/SKILL.md) | The code review procedure as a reusable Agent Skill |
 | [config/ruff.toml](config/ruff.toml) | The mechanical code rules as linter configuration |
