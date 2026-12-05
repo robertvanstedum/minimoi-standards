@@ -1,0 +1,18 @@
+# Shared linter and formatter settings for MiniMoi projects (rules CR-11 and CR-12).
+# Projects extend this file and apply it to changed files first, so existing code
+# is not rewritten in one go.
+line-length = 120
+target-version = "py311"
+
+[lint]
+# E/F: errors and pyflakes (unused imports and names, CR-11); B: likely bugs;
+# BLE: blind except (CR-07); S110/S112: try-except-pass/continue (CR-07);
+# ERA: commented-out code (CR-11); ANN2: return types on public functions (CR-12).
+select = ["E", "F", "B", "BLE", "S110", "S112", "ERA", "ANN2"]
+ignore = ["E501"]
+
+[lint.per-file-ignores]
+"tests/**" = ["ANN2", "S110"]
+
+[format]
+quote-style = "preserve"
