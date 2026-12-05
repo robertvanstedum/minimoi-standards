@@ -8,6 +8,7 @@ v1.0.0 proposed · 4 December 2026 · Drafted by Claude Code at the owner's requ
 - The whole software lifecycle, from intake and roadmap to operations, not only code rules.
 - Aligned with how the AI industry builds and runs agents and software.
 - **Light up front, continuous after.** Some checks before merge, but review is also asynchronous and retrospective. Agents know their work may be audited later, and their stamp is on the code so we know who to go back to.
+- **Deep review on staging.** A deep review while a change is on staging is machine time, so it can be a criterion for production; but don't overburden the work, and don't make it a one-time thing (RV-10, with RV-09 after).
 
 ## 2. Choices that follow industry practice
 

@@ -67,6 +67,7 @@ Who reviews what, how findings are written and when a document is final.
 | [RV-08](review/RV-08-light-gate-up-front-review-continues-after.md) | Light gate up front, review continues after | fix | process (recorded evidence) |
 | [RV-09](review/RV-09-all-work-may-be-audited-later.md) | All work may be audited later | fix | process (recorded evidence) |
 | [RV-07](review/RV-07-unverified-claims-are-marked.md) | Unverified claims are marked | fix | model judgement |
+| [RV-10](review/RV-10-deep-review-while-on-staging.md) | Deep review while the change is on staging | fix | process (recorded evidence) |
 
 ## Code (CR)
 

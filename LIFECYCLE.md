@@ -26,7 +26,7 @@ One path for all work. Each stage has an output, a gate that must be true before
 | 7 | **Detailed design** | Design note: reuse, interfaces, failures, security, cost, rollout, test plan | Maps every acceptance test | Builder | DD-01 to DD-06 |
 | 8 | **Build** | Branch and pull request with tests | Code rules; tests on the head commit | Builder | CR-01 to CR-12, TS-01 |
 | 9 | **Light gate** | Automatic checks pass; author stamp and risk stated; pre-merge review only for risky changes | Tests, linter, leak scan green; risky changes reviewed | Builder; Codex for risky diffs | RV-08, AG-06, RV-01 |
-| 10 | **Dev** | Deployed to the Dev host; end-to-end run recorded; post-deploy check | E2E and regression pass, or failures stated | Builder | RL-01, TS-03, TS-04 |
+| 10 | **Dev** | Deployed to the Dev host; end-to-end run recorded; post-deploy check; deep review of the whole change by an agent | E2E and regression pass, or failures stated; deep-review `fix` findings resolved or waived | Builder; Code Review agent or Codex for the deep review | RL-01, TS-03, TS-04, RV-10 |
 | 11 | **Owner acceptance** | The owner's check on Dev; release ticket | Release ticket names the commits; approval names the commit | The owner | RL-02, RL-03 |
 | 12 | **Production** | Merge and pipeline deploy; post-deploy check | One deploy at a time; check passes | The owner merges; pipeline deploys | RL-05 to RL-07, TS-04 |
 | 13 | **Operate** | Health watched; incidents recorded; cleanup reported | Alerts owned | Builders, Master Craftsman | OP-01 to OP-05 |
@@ -35,7 +35,7 @@ One path for all work. Each stage has an output, a gate that must be true before
 
 ## Light up front, continuous after
 
-The owner's direction (4 Dec 2026): no heavy process up front. Every change passes quick automatic checks and states its author; only risky changes wait for a review before merge. Review continues after merge and in retrospective audits, and every agent knows its work may be audited later. The author's stamp on each commit ([AG-06](rules/agents/AG-06-every-change-carries-its-author-s-stamp.md)) says who to go back to.
+The owner's direction (4 Dec 2026): no heavy process up front. Every change passes quick automatic checks and states its author; only risky changes wait for a review before merge. While a change is on staging an agent reviews it in depth (machine time, so every change) and its `fix` findings must be settled before production ([RV-10](rules/review/RV-10-deep-review-while-on-staging.md)). Review continues after merge and in retrospective audits, and every agent knows its work may be audited later. The author's stamp on each commit ([AG-06](rules/agents/AG-06-every-change-carries-its-author-s-stamp.md)) says who to go back to.
 
 ## Small changes
 
